@@ -1,0 +1,54 @@
+# GitHub 源码归档采用允许清单。新的源码目录、脚本或资源需逐项放行。
+# Git 仍会跟踪已提交的文件；这些规则不会清除已有历史。
+*
+
+!/.gitignore
+!/README.md
+
+# 自有 App 源码、桥接入口和应用配置
+!/App/
+!/App/*.swift
+!/App/Info.plist
+!/App/SeeMoBridge.h
+
+# Xcode 工程和团队共享的构建方案
+!/SeeMoMonitor.xcodeproj/
+!/SeeMoMonitor.xcodeproj/project.pbxproj
+!/SeeMoMonitor.xcodeproj/xcshareddata/
+!/SeeMoMonitor.xcodeproj/xcshareddata/xcschemes/
+!/SeeMoMonitor.xcodeproj/xcshareddata/xcschemes/SeeMoMonitor.xcscheme
+
+# 随源码提供的本地验证入口
+!/scripts/
+!/scripts/check-core.sh
+
+# 明确保留在本地的资料
+/SeemoProvided/
+/docs/
+/.planning/
+/.gsd/
+/.omx/
+/AGENTS.md
+/resources/3DLUT/
+
+# 构建、签名、设备取证、编辑器状态也受默认规则保护
+/.build/
+DerivedData/
+xcuserdata/
+*.xcarchive
+*.xcresult
+*.ipa
+*.dSYM
+*.framework
+*.xcframework
+*.p12
+*.p8
+*.mobileprovision
+.env
+.env.*
+*.jsonl
+*.log
+*.mov
+*.mp4
+*.cube
+.DS_Store

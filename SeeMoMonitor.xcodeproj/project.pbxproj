@@ -1,0 +1,327 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+        A10000000000000000000014 /* ColorValidationCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015; };
+        A10000000000000000000015 /* ColorValidationProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016; };
+        A10000000000000000000016 /* ColorValidationLive.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017; };
+        A10000000000000000000013 /* MonitorUIStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014; };
+        A10000000000000000000011 /* MonitorAudioMeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012; };
+        A10000000000000000000010 /* MonitorScopes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011; };
+        A10000000000000000000008 /* MonitorCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009; };
+        A10000000000000000000009 /* MonitorRendering.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010; };
+		A10000000000000000000001 /* SeeMoMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* SeeMoMonitorApp.swift */; };
+		A10000000000000000000002 /* StreamCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* StreamCore.swift */; };
+		A10000000000000000000003 /* ACNBasicCommunication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ACNBasicCommunication.framework */; };
+		A10000000000000000000004 /* ACNBaseFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* ACNBaseFoundation.framework */; };
+		A10000000000000000000005 /* ACNBasicCommunication.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ACNBasicCommunication.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A10000000000000000000006 /* ACNBaseFoundation.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* ACNBaseFoundation.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A10000000000000000000012 /* 3DLUT in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* 3DLUT */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A30000000000000000000001 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				A10000000000000000000005 /* ACNBasicCommunication.framework in Embed Frameworks */,
+				A10000000000000000000006 /* ACNBaseFoundation.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+        A20000000000000000000015 /* ColorValidationCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorValidationCore.swift; sourceTree = "<group>"; };
+        A20000000000000000000016 /* ColorValidationProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorValidationProbe.swift; sourceTree = "<group>"; };
+        A20000000000000000000017 /* ColorValidationLive.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorValidationLive.swift; sourceTree = "<group>"; };
+        A20000000000000000000014 /* MonitorUIStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorUIStyle.swift; sourceTree = "<group>"; };
+        A20000000000000000000012 /* MonitorAudioMeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorAudioMeter.swift; sourceTree = "<group>"; };
+        A20000000000000000000011 /* MonitorScopes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorScopes.swift; sourceTree = "<group>"; };
+        A20000000000000000000009 /* MonitorCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorCore.swift; sourceTree = "<group>"; };
+        A20000000000000000000010 /* MonitorRendering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitorRendering.swift; sourceTree = "<group>"; };
+		A20000000000000000000001 /* SeeMoMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeeMoMonitorApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* StreamCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamCore.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* SeeMoBridge.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SeeMoBridge.h; sourceTree = "<group>"; };
+		A20000000000000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ACNBasicCommunication.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ACNBasicCommunication.framework; path = SeemoProvided/SDK/Frameworks/ACNBasicCommunication.framework; sourceTree = SOURCE_ROOT; };
+		A20000000000000000000006 /* ACNBaseFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ACNBaseFoundation.framework; path = SeemoProvided/SDK/Frameworks/ACNBaseFoundation.framework; sourceTree = SOURCE_ROOT; };
+		A20000000000000000000007 /* SeeMoMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SeeMoMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A20000000000000000000013 /* 3DLUT */ = {isa = PBXFileReference; lastKnownFileType = folder; path = resources/3DLUT; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A30000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000003 /* ACNBasicCommunication.framework in Frameworks */,
+				A10000000000000000000004 /* ACNBaseFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A40000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A40000000000000000000002 /* App */,
+				A20000000000000000000013 /* 3DLUT */,
+				A40000000000000000000003 /* Frameworks */,
+				A40000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A40000000000000000000002 /* App */ = {
+			isa = PBXGroup;
+			children = (
+                A20000000000000000000009 /* MonitorCore.swift */,
+                A20000000000000000000010 /* MonitorRendering.swift */,
+                A20000000000000000000011 /* MonitorScopes.swift */,
+                A20000000000000000000012 /* MonitorAudioMeter.swift */,
+                A20000000000000000000014 /* MonitorUIStyle.swift */,
+                A20000000000000000000015 /* ColorValidationCore.swift */,
+                A20000000000000000000016 /* ColorValidationProbe.swift */,
+                A20000000000000000000017 /* ColorValidationLive.swift */,
+				A20000000000000000000001 /* SeeMoMonitorApp.swift */,
+				A20000000000000000000002 /* StreamCore.swift */,
+				A20000000000000000000003 /* SeeMoBridge.h */,
+				A20000000000000000000004 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000003 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000005 /* ACNBasicCommunication.framework */,
+				A20000000000000000000006 /* ACNBaseFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A40000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000007 /* SeeMoMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A50000000000000000000001 /* SeeMoMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000002 /* Build configuration list for PBXNativeTarget "SeeMoMonitor" */;
+			buildPhases = (
+				A30000000000000000000003 /* Sources */,
+				A30000000000000000000004 /* Resources */,
+				A30000000000000000000002 /* Frameworks */,
+				A30000000000000000000001 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SeeMoMonitor;
+			productName = SeeMoMonitor;
+			productReference = A20000000000000000000007 /* SeeMoMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A60000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					A50000000000000000000001 = {
+						CreatedOnToolsVersion = 26.4;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "SeeMoMonitor" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				zh_CN,
+				en,
+				Base,
+			);
+			mainGroup = A40000000000000000000001;
+			productRefGroup = A40000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A50000000000000000000001 /* SeeMoMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A30000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000012 /* 3DLUT in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A30000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+                A10000000000000000000008 /* MonitorCore.swift in Sources */,
+                A10000000000000000000009 /* MonitorRendering.swift in Sources */,
+                A10000000000000000000010 /* MonitorScopes.swift in Sources */,
+                A10000000000000000000011 /* MonitorAudioMeter.swift in Sources */,
+                A10000000000000000000013 /* MonitorUIStyle.swift in Sources */,
+                A10000000000000000000014 /* ColorValidationCore.swift in Sources */,
+                A10000000000000000000015 /* ColorValidationProbe.swift in Sources */,
+                A10000000000000000000016 /* ColorValidationLive.swift in Sources */,
+				A10000000000000000000001 /* SeeMoMonitorApp.swift in Sources */,
+				A10000000000000000000002 /* StreamCore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A70000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A70000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		A70000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MC89256WB8;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/SeemoProvided/SDK/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.seemo.smartfocus.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = App/SeeMoBridge.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A70000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = MC89256WB8;
+				ENABLE_BITCODE = NO;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)/SeemoProvided/SDK/Frameworks",
+				);
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = local.seemo.smartfocus.monitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = App/SeeMoBridge.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "SeeMoMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000000000000000000001 /* Debug */,
+				A70000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000002 /* Build configuration list for PBXNativeTarget "SeeMoMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A70000000000000000000003 /* Debug */,
+				A70000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = A60000000000000000000001 /* Project object */;
+}
